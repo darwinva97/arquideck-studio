@@ -1,4 +1,4 @@
-# Arquideck Studio
+# H11 Arquitectura
 
 Landing estática de un estudio de arquitectura y remodelación premium con planes de pago a crédito. Construida con [Astro](https://astro.build/) y desplegada en Cloudflare Pages.
 
